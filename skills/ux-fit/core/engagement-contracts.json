@@ -1,0 +1,210 @@
+{
+  "format": 1,
+  "brief_ids": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "B11"
+  ],
+  "engagements": {
+    "new-product": {
+      "brief_scope": "full",
+      "phases": [
+        "discover",
+        "interview",
+        "diagnose",
+        "direction",
+        "system",
+        "domain",
+        "critique",
+        "deliver"
+      ],
+      "optional_phases": [
+        "ai-product"
+      ],
+      "required_headings": [
+        {
+          "id": "design-brief",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+2\\.\\s+)?Design Brief(?:\\s*:|\\b)"
+        },
+        {
+          "id": "system-spec",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+4\\.\\s+)?System(?:\\s+spec)?(?:\\s*:|\\b)"
+        },
+        {
+          "id": "critique-report",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+7\\.\\s+)?Critique report(?:\\s*:|\\b)"
+        }
+      ],
+      "direction_count": {
+        "minimum": 2,
+        "maximum": 3
+      },
+      "special_rules": [
+        "The System spec includes buildability, component priority, phasing, and effect budgets."
+      ]
+    },
+    "redesign": {
+      "brief_scope": "full",
+      "phases": [
+        "discover",
+        "interview",
+        "diagnose",
+        "direction",
+        "system",
+        "domain",
+        "critique",
+        "deliver"
+      ],
+      "optional_phases": [
+        "ai-product"
+      ],
+      "required_headings": [
+        {
+          "id": "design-brief",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+2\\.\\s+)?Design Brief(?:\\s*:|\\b)"
+        },
+        {
+          "id": "system-spec",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+4\\.\\s+)?System(?:\\s+spec)?(?:\\s*:|\\b)"
+        },
+        {
+          "id": "critique-report",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+7\\.\\s+)?Critique report(?:\\s*:|\\b)"
+        }
+      ],
+      "direction_count": {
+        "minimum": 2,
+        "maximum": 3
+      },
+      "special_rules": [
+        "B4 is an equity audit.",
+        "The Direction memo is scoped to justified changes.",
+        "The System spec is a delta from the current system."
+      ]
+    },
+    "improve": {
+      "brief_scope": "compressed-b4-expanded",
+      "phases": [
+        "discover",
+        "interview",
+        "diagnose",
+        "domain",
+        "critique",
+        "deliver"
+      ],
+      "optional_phases": [
+        "system",
+        "ai-product"
+      ],
+      "required_headings": [
+        {
+          "id": "design-brief",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+2\\.\\s+)?Design Brief(?:\\s*:|\\b)"
+        },
+        {
+          "id": "keep-list",
+          "pattern": "^#{1,6}\\s+Keep list(?:\\s*:|\\b)"
+        },
+        {
+          "id": "fix-list",
+          "pattern": "^#{1,6}\\s+Fix list(?:\\s*:|\\b)"
+        },
+        {
+          "id": "improve-list",
+          "pattern": "^#{1,6}\\s+Improve list(?:\\s*:|\\b)"
+        },
+        {
+          "id": "critique-report",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+7\\.\\s+)?Critique report(?:\\s*:|\\b)"
+        }
+      ],
+      "direction_count": {
+        "minimum": 0,
+        "maximum": 0
+      },
+      "special_rules": [
+        "Expand B4 item by item.",
+        "Apply the necessity test and proportionality ladder.",
+        "Use only targeted System token deltas when findings require them.",
+        "Add an Escalation note only when evidence warrants direction-level redesign."
+      ]
+    },
+    "review-only": {
+      "brief_scope": "compressed",
+      "phases": [
+        "discover",
+        "interview",
+        "diagnose",
+        "domain",
+        "critique",
+        "deliver"
+      ],
+      "optional_phases": [
+        "ai-product"
+      ],
+      "required_headings": [
+        {
+          "id": "design-brief",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+2\\.\\s+)?Design Brief(?:\\s*:|\\b)"
+        },
+        {
+          "id": "critique-report",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+7\\.\\s+)?Critique report(?:\\s*:|\\b)"
+        }
+      ],
+      "direction_count": {
+        "minimum": 0,
+        "maximum": 0
+      },
+      "special_rules": [
+        "Report ranked findings without performing a redesign.",
+        "Mark findings that depend on missing equity evidence."
+      ]
+    },
+    "single-flow": {
+      "brief_scope": "compressed",
+      "phases": [
+        "discover",
+        "interview",
+        "diagnose",
+        "system",
+        "domain",
+        "critique",
+        "deliver"
+      ],
+      "optional_phases": [
+        "ai-product"
+      ],
+      "required_headings": [
+        {
+          "id": "design-brief",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+2\\.\\s+)?Design Brief(?:\\s*:|\\b)"
+        },
+        {
+          "id": "flow-guidance",
+          "pattern": "^#{1,6}\\s+Flow guidance(?:\\s*:|\\b)"
+        },
+        {
+          "id": "critique-report",
+          "pattern": "^#{1,6}\\s+(?:Step\\s+7\\.\\s+)?Critique report(?:\\s*:|\\b)"
+        }
+      ],
+      "direction_count": {
+        "minimum": 0,
+        "maximum": 0
+      },
+      "special_rules": [
+        "Derive only the System rules needed by the target flow.",
+        "Cover entry, every screen or state, error and empty states, and exit."
+      ]
+    }
+  }
+}

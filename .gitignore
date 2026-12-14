@@ -1,1 +1,25 @@
 .DS_Store
+
+# Copyrighted books, source binaries, and local reading extracts
+*.pdf
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.txt
+sources/
+books/
+research/notes/
+
+# Private denylists, client artifacts, and local workspace state
+.private/
+.scrum/
+.build/
+scratch/
+tmp/
+handoffs/
+
+# Generated Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/

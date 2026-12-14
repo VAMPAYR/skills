@@ -1,0 +1,234 @@
+{
+  "format": 1,
+  "default_budget_tokens": 32000,
+  "common": [
+    {
+      "path": "core/workflow.md",
+      "sections": [
+        "## Stance",
+        "## Evidence discipline"
+      ]
+    }
+  ],
+  "phases": {
+    "discover": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 0. Detect what is known"
+        ]
+      }
+    ],
+    "interview": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 1. The Fit Interview"
+        ]
+      },
+      {
+        "path": "references/interview.md",
+        "full": true
+      }
+    ],
+    "diagnose": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 2. Diagnosis: write the Design Brief"
+        ]
+      }
+    ],
+    "direction": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 3. Direction"
+        ]
+      }
+    ],
+    "system": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 4. System"
+        ]
+      },
+      {
+        "path": "references/foundations.md",
+        "full": true
+      },
+      {
+        "path": "references/craft.md",
+        "full": true
+      }
+    ],
+    "domain": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 5. Domain pass"
+        ]
+      },
+      {
+        "path": "references/domains.md",
+        "full": true
+      }
+    ],
+    "ai-product": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 6. AI-product pass"
+        ]
+      },
+      {
+        "path": "references/ai-products.md",
+        "full": true
+      }
+    ],
+    "critique": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 7. Critique gate"
+        ]
+      },
+      {
+        "path": "references/critique.md",
+        "full": true
+      },
+      {
+        "path": "references/anti-generic.md",
+        "full": true
+      }
+    ],
+    "deliver": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "## Output contracts",
+          "## Anti-generic rules"
+        ]
+      }
+    ]
+  },
+  "engagements": {
+    "new-product": [],
+    "redesign": [],
+    "improve": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "## Output contracts"
+        ]
+      }
+    ],
+    "review-only": [],
+    "single-flow": []
+  },
+  "triggers": {
+    "ingestion-full": [
+      {
+        "path": "references/interview.md",
+        "full": true
+      }
+    ],
+    "motion": [
+      {
+        "path": "core/motion-policy.md",
+        "full": true
+      },
+      {
+        "path": "references/foundations.md",
+        "sections": [
+          "## 9. Motion"
+        ]
+      },
+      {
+        "path": "references/craft.md",
+        "sections": [
+          "## 7. Motion personality"
+        ]
+      },
+      {
+        "path": "references/anti-generic.md",
+        "sections": [
+          "## Motion"
+        ]
+      }
+    ],
+    "implementation-craft": [
+      {
+        "path": "references/implementation-craft.md",
+        "full": true
+      },
+      {
+        "path": "references/tooling-and-mcps.md",
+        "full": true
+      }
+    ],
+    "tooling": [
+      {
+        "path": "references/tooling-and-mcps.md",
+        "full": true
+      }
+    ],
+    "domain": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 5. Domain pass"
+        ]
+      },
+      {
+        "path": "references/domains.md",
+        "full": true
+      }
+    ],
+    "ai-product": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 6. AI-product pass"
+        ]
+      },
+      {
+        "path": "references/ai-products.md",
+        "full": true
+      }
+    ],
+    "critique": [
+      {
+        "path": "core/workflow.md",
+        "sections": [
+          "### Step 7. Critique gate"
+        ]
+      },
+      {
+        "path": "references/critique.md",
+        "full": true
+      },
+      {
+        "path": "references/anti-generic.md",
+        "full": true
+      }
+    ],
+    "rendered-verification": [
+      {
+        "path": "core/rendered-verification.md",
+        "full": true
+      },
+      {
+        "path": "references/tooling-and-mcps.md",
+        "full": true
+      }
+    ]
+  },
+  "tail": [
+    {
+      "path": "core/execution-checklist.md",
+      "full": true
+    }
+  ]
+}

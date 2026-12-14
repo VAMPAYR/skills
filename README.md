@@ -40,6 +40,7 @@ This is your shortcut to great interfaces. A shortcut to stand out in a sea of s
 
 ## Reference
 
+- **[ux-fit](./skills/ux-fit/SKILL.md)**: Brief-driven UI and UX diagnosis, direction memos, token-level system specs, domain and AI-product checks, critique gates, deterministic routing and validation helpers, and MCP, Blender, browser-verification, and sibling-skill orchestration.
 - **[emil-design-eng](./skills/emil-design-eng/SKILL.md)** — The main skill that consists of mostly animation, but also some design advice.
 - **[animate](./skills/animate/SKILL.md)** — Builds an animation from scratch while choosing the correct curve, duration, properties, and so on.
 - **[animate-expo](./skills/animate-expo/SKILL.md)** — The same bar, for React Native and Expo: gestures, sheets, haptics, screen transitions, and keeping motion off the JS thread.
